@@ -39,5 +39,9 @@ kubectl get pods -n kube-system -l 'app in (secrets-store-csi-driver,secrets-sto
 - Create a key vault with Azure role-based access control (Azure RBAC).
 
 ```
-az keyvault create -n aks-demo-abhi -g keyvault-demo -l eastus --enable-rbac-authorization
+az provider register --namespace Microsoft.KeyVault
+and
+az provider show --namespace Microsoft.KeyVault --query registrationState -o tsv
+
+az keyvault create -n aks-demo-ritu -g keyvault-demo -l eastus --enable-rbac-authorization
 ```
