@@ -29,6 +29,8 @@ az aks get-credentials --resource-group keyvault-demo --name keyvault-demo-clust
 #### Verify that each node in your cluster's node pool has a Secrets Store CSI Driver pod and a Secrets Store Provider Azure pod running
 
 ```
+kubectl config current-context
+
 kubectl get pods -n kube-system -l 'app in (secrets-store-csi-driver,secrets-store-provider-azure)' -o wide
 ```
 
