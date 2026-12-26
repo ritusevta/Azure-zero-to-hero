@@ -4,6 +4,10 @@
 
 ```
 az group create --name keyvault-demo --location eastus
+or
+az group create --name keyvault-demo --location southindia
+or
+az group create --name keyvault-demo --location "South India"
 ```
 
 ## AKS Creation and Configuration
